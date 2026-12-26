@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "denote.openapi",
+  "name": "OpenAPI",
+  "version": "0.1.0",
+  "description": "OpenAPI validation, endpoint summaries, and mock responses.",
+  "publisher": {
+    "name": "Denote",
+    "url": "https://github.com/denote-io/denote-openapi"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/denote-io/denote-openapi",
+  "icon": "icon.svg",
+  "category": "code",
+  "compatibility": {
+    "apiVersion": 1,
+    "minimumDenoteVersion": "1.1.14",
+    "maximumDenoteVersion": "2.0.0"
+  },
+  "permissions": [],
+  "entrypoint": "dist/index.js",
+  "documentation": "guide.md"
+}
